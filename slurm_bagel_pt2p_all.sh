@@ -6,7 +6,7 @@ NGPU=2
 WORK_DIR=/gpfs/home/linjli/source/SpatialReasoning_Eval
 OUTPUT_DIR=/gpfs/projects/krishna/linjli/bagel_eval/outputs_bagel_pt2p
 LOG_DIR=${WORK_DIR}/slurm_logs_pt2p
-CONDA_ENV=/gpfs/projects/krishna/envs/thinkmorph
+CONDA_ENV=/gpfs/projects/krishna/linjli/envs/thinkmorph
 CPUS=$((NGPU * 8))
 MEM=$((NGPU * 200))
 
